@@ -150264,6 +150264,286 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.5194/hess-30-7121-2026": {
+      "title": "Process diagnostics of snowmelt runoff in global hydrological and land surface models",
+      "journal": "Hydrology and Earth System Sciences",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/hess-30-7197-2026": {
+      "title": "New insights from fully-integrated surface-subsurface hydrological modeling",
+      "journal": "Hydrology and Earth System Sciences",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/hess-30-7061-2026": {
+      "title": "Testing the temporal and spatial transferability of a water balance model",
+      "journal": "Hydrology and Earth System Sciences",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1029/2026gl126021": {
+      "title": "Noise Magnitude Alone Does Not Explain Model Failure",
+      "journal": "Geophysical Research Letters",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1126/sciadv.aeh0536": {
+      "title": "Geophysics-informed hydrologic modeling reveals contrasting regolith and bedrock responses",
+      "journal": "Science Advances",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1016/j.jhydrol.2026.136850": {
+      "title": "Hydrological model applicability and ensemble prediction",
+      "journal": "Journal of Hydrology",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1080/02626667.2026.2764294": {
+      "title": "Constraining Hydrological Models with Limited Data",
+      "journal": "Hydrological Sciences Journal",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1111/1752-1688.70177": {
+      "title": "From Hybrid Hydrological Models to Scalable Water Intelligence",
+      "journal": "JAWRA",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1016/j.jhydrol.2026.136866": {
+      "title": "A DeepSF framework for LSTM-based dynamic scaling of conceptual runoff responses",
+      "journal": "Journal of Hydrology",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1029/2026jh001288": {
+      "title": "High-Flow Forecasting With a Deep Learning-Based Dynamic Feature Fusion Approach",
+      "journal": "JGR Machine Learning and Computation",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1038/s41598-026-81184-8": {
+      "title": "FP-TTFNet: fourier periodic embedding enhanced multi-scale deep learning for monthly runoff prediction",
+      "journal": "Scientific Reports",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1080/20964471.2026.2746174": {
+      "title": "Coupled water-sediment modeling in the Yellow River Basin",
+      "journal": "Big Earth Data",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1088/1748-9326/aec4f4": {
+      "title": "Mitigating downstream thermal stress and hydropeaking through reservoir operation",
+      "journal": "Environmental Research Letters",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1080/02626667.2026.2767643": {
+      "title": "On the future of reservoir operation and its rift with current research directions",
+      "journal": "Hydrological Sciences Journal",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1111/1752-1688.70159": {
+      "title": "Benchmarking Analog and Ensemble-Based Seasonal Forecasting Strategies",
+      "journal": "JAWRA",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1016/j.ejrh.2026.104224": {
+      "title": "Evaluating the influence of reservoir storage dynamics on runoff processes",
+      "journal": "Journal of Hydrology Regional Studies",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/nhess-26-5941-2026": {
+      "title": "Retreating glaciers and snow cover are amplifying summer droughts",
+      "journal": "Natural Hazards and Earth System Sciences",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1175/jcli-d-25-0519.1": {
+      "title": "The Shift from Dry to Warm Dominance in Snow Drought on the Tibetan Plateau",
+      "journal": "Journal of Climate",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1002/joc.70682": {
+      "title": "Detecting Climate Change Trends in a Snow-Dominated Mediterranean Watershed",
+      "journal": "International Journal of Climatology",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/hess-30-7177-2026": {
+      "title": "Characterizing runoff response to rainfall in permafrost catchments",
+      "journal": "Hydrology and Earth System Sciences",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1016/j.agrformet.2026.111614": {
+      "title": "Detecting stationarity in seasonal streamflow across North America and Europe",
+      "journal": "Agricultural and Forest Meteorology",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1016/j.ecolind.2026.115848": {
+      "title": "Attribution of changes in hydrological extremes in the eastern headwaters of the Asian water tower",
+      "journal": "Ecological Indicators",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1016/j.ejrh.2026.104256": {
+      "title": "Spatiotemporal variations and multi-scenario projections of streamflow and river water temperature",
+      "journal": "Journal of Hydrology Regional Studies",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1111/jfr3.70260": {
+      "title": "Can Pre-Computed Flood Libraries Efficiently Support Surface Water Flood Forecasting?",
+      "journal": "Journal of Flood Risk Management",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1038/s44304-026-00295-4": {
+      "title": "SWOT flood data builds a foundation to assess the devastation or value of floods",
+      "journal": "npj Natural Hazards",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1016/j.advwatres.2026.105577": {
+      "title": "Enhancing compound flood forecast mapping",
+      "journal": "Advances in Water Resources",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1016/j.jhydrol.2026.136849": {
+      "title": "Hydroclimatic and catchment controls on drought propagation",
+      "journal": "Journal of Hydrology",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1016/j.ejrh.2026.104270": {
+      "title": "Surface water connectivity under drought stress",
+      "journal": "Journal of Hydrology Regional Studies",
+      "first_seen": "2026-11-30",
+      "sources": [
+        "weekly-2026-W47"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -158707,6 +158987,29 @@
       "timestamp": "2026-11-30T11:06:37.616485",
       "date": "2026-11-22",
       "papers_found": 0
+    },
+    "weekly-2026-W47": {
+      "type": "weekly",
+      "timestamp": "2026-11-30T11:21:38.016439",
+      "date": "2026-11-30",
+      "topics": [
+        "hydrology",
+        "hydrologic model",
+        "river",
+        "runoff",
+        "streamflow",
+        "reservoir",
+        "water management",
+        "flood",
+        "drought",
+        "seasonal",
+        "land surface model",
+        "climate change",
+        "hydropower",
+        "surface water",
+        "irrigation",
+        "earth system model"
+      ]
     }
   }
 }
