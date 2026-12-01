@@ -150264,6 +150264,16 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.1073/pnas.2633722123": {
+      "title": "Failure of a tropical upwelling rapidly collapsed Panama's anchoveta fishery and its exports",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "first_seen": "2026-12-01",
+      "sources": [
+        "daily-2026-11-23"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -158700,6 +158710,12 @@
       "type": "daily",
       "timestamp": "2026-11-29T11:06:34.504217",
       "date": "2026-11-21",
+      "papers_found": 1
+    },
+    "daily-2026-11-23": {
+      "type": "daily",
+      "timestamp": "2026-12-01T11:09:53.691520",
+      "date": "2026-11-23",
       "papers_found": 1
     }
   }

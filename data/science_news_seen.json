@@ -19857,6 +19857,162 @@
       "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
       "decision": "rejected",
       "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11468-6": {
+      "first_seen": "2026-12-01",
+      "url": "https://www.nature.com/articles/s41586-026-11468-6",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11472-w": {
+      "first_seen": "2026-12-01",
+      "url": "https://www.nature.com/articles/s41586-026-11472-w",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03882-7": {
+      "first_seen": "2026-12-01",
+      "url": "https://www.nature.com/articles/d41586-026-03882-7",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03883-6": {
+      "first_seen": "2026-12-01",
+      "url": "https://www.nature.com/articles/d41586-026-03883-6",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03886-3": {
+      "first_seen": "2026-12-01",
+      "url": "https://www.nature.com/articles/d41586-026-03886-3",
+      "decision": "kept",
+      "bucket": "cross-discipline"
+    },
+    "https://www.nature.com/articles/d41586-026-03898-z": {
+      "first_seen": "2026-12-01",
+      "url": "https://www.nature.com/articles/d41586-026-03898-z",
+      "decision": "kept",
+      "bucket": "ai-method"
+    },
+    "https://www.nature.com/articles/d41586-026-03889-0": {
+      "first_seen": "2026-12-01",
+      "url": "https://www.nature.com/articles/d41586-026-03889-0",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11319-4": {
+      "first_seen": "2026-12-01",
+      "url": "https://www.nature.com/articles/s41586-026-11319-4",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03884-5": {
+      "first_seen": "2026-12-01",
+      "url": "https://www.nature.com/articles/d41586-026-03884-5",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03771-z": {
+      "first_seen": "2026-12-01",
+      "url": "https://www.nature.com/articles/d41586-026-03771-z",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03908-0": {
+      "first_seen": "2026-12-01",
+      "url": "https://www.nature.com/articles/d41586-026-03908-0",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41592-026-03332-2": {
+      "first_seen": "2026-12-01",
+      "url": "https://www.nature.com/articles/s41592-026-03332-2",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41467-026-79239-5": {
+      "first_seen": "2026-12-01",
+      "url": "https://www.nature.com/articles/s41467-026-79239-5",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.z91ayh0": {
+      "first_seen": "2026-12-01",
+      "url": "https://www.science.org/content/article/little-ignorance-can-make-ai-more-creative",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zraizn6": {
+      "first_seen": "2026-12-01",
+      "url": "https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof",
+      "decision": "kept",
+      "bucket": "ai-method"
+    },
+    "https://www.science.org/doi/10.1126/science.zx0t821": {
+      "first_seen": "2026-12-01",
+      "url": "https://www.science.org/content/article/new-sustainability-metric-measures-every-nation-s-bond-nature",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1150237": {
+      "first_seen": "2026-12-01",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1150179": {
+      "first_seen": "2026-12-01",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1150115": {
+      "first_seen": "2026-12-01",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1150009": {
+      "first_seen": "2026-12-01",
+      "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1148915": {
+      "first_seen": "2026-12-01",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1149877": {
+      "first_seen": "2026-12-01",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.quantamagazine.org/?p=169635": {
+      "first_seen": "2026-12-01",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/business/customer-stories/netomi-2026": {
+      "first_seen": "2026-12-01",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/index/people-must-remain-in-control-of-the-future": {
+      "first_seen": "2026-12-01",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/business/customer-stories/smart-biz-it-dots": {
+      "first_seen": "2026-12-01",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "decision": "rejected",
+      "bucket": null
     }
   }
 }
