@@ -150274,6 +150274,36 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.1038/s41467-026-79659-3": {
+      "title": "Cyclical high-magnitude lake drainage slows Greenland ice sheet motion",
+      "journal": "Nature Communications",
+      "first_seen": "2026-12-02",
+      "sources": [
+        "daily-2026-11-24"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1029/2026gl125441": {
+      "title": "Two Core Periods of Interdecadal Reduced Summer Precipitation Over the Middle and Lower Yangtze River Basin in the Early 21st Century",
+      "journal": "Geophysical Research Letters",
+      "first_seen": "2026-12-02",
+      "sources": [
+        "daily-2026-11-24"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1029/2026gl126490": {
+      "title": "Future Phenology of Chinese Vegetation Is Mediated by Hot Drought Extremes",
+      "journal": "Geophysical Research Letters",
+      "first_seen": "2026-12-02",
+      "sources": [
+        "daily-2026-11-24"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -158717,6 +158747,12 @@
       "timestamp": "2026-12-01T11:09:53.691520",
       "date": "2026-11-23",
       "papers_found": 1
+    },
+    "daily-2026-11-24": {
+      "type": "daily",
+      "timestamp": "2026-12-02T11:10:57.353693",
+      "date": "2026-11-24",
+      "papers_found": 3
     }
   }
 }
