@@ -150304,6 +150304,36 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.1029/2026gl124623": {
+      "title": "Continental-Scale Dynamic Flood Routing via Graph Fourier Neural Operator",
+      "journal": "Geophysical Research Letters",
+      "first_seen": "2026-12-03",
+      "sources": [
+        "daily-2026-11-25"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1029/2026gl125474": {
+      "title": "Multidimensional Soil Degradation and Contrasting Functional Recovery After Fire",
+      "journal": "Geophysical Research Letters",
+      "first_seen": "2026-12-03",
+      "sources": [
+        "daily-2026-11-25"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1029/2026gl126237": {
+      "title": "Hydrodynamic Nonlinear Interactions in River-Dominated Deltas: Wax Lake Delta (Louisiana, USA)",
+      "journal": "Geophysical Research Letters",
+      "first_seen": "2026-12-03",
+      "sources": [
+        "daily-2026-11-25"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -158752,6 +158782,12 @@
       "type": "daily",
       "timestamp": "2026-12-02T11:10:57.353693",
       "date": "2026-11-24",
+      "papers_found": 3
+    },
+    "daily-2026-11-25": {
+      "type": "daily",
+      "timestamp": "2026-12-03T11:13:22.578372",
+      "date": "2026-11-25",
       "papers_found": 3
     }
   }
