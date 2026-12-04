@@ -150334,6 +150334,16 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.1126/science.aei2575": {
+      "title": "Abrupt surface water decline during 2023–2024 record warming",
+      "journal": "Science",
+      "first_seen": "2026-12-04",
+      "sources": [
+        "daily-2026-11-26"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -158789,6 +158799,12 @@
       "timestamp": "2026-12-03T11:13:22.578372",
       "date": "2026-11-25",
       "papers_found": 3
+    },
+    "daily-2026-11-26": {
+      "type": "daily",
+      "timestamp": "2026-12-04T11:08:10.604590",
+      "date": "2026-11-26",
+      "papers_found": 1
     }
   }
 }
