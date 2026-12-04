@@ -20583,6 +20583,162 @@
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "decision": "rejected",
       "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03915-1": {
+      "first_seen": "2026-12-04",
+      "url": "https://www.nature.com/articles/d41586-026-03915-1",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-02726-8": {
+      "first_seen": "2026-12-04",
+      "url": "https://www.nature.com/articles/d41586-026-02726-8",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11476-6": {
+      "first_seen": "2026-12-04",
+      "url": "https://www.nature.com/articles/s41586-026-11476-6",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03902-6": {
+      "first_seen": "2026-12-04",
+      "url": "https://www.nature.com/articles/d41586-026-03902-6",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11500-9": {
+      "first_seen": "2026-12-04",
+      "url": "https://www.nature.com/articles/s41586-026-11500-9",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03876-5": {
+      "first_seen": "2026-12-04",
+      "url": "https://www.nature.com/articles/d41586-026-03876-5",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03893-4": {
+      "first_seen": "2026-12-04",
+      "url": "https://www.nature.com/articles/d41586-026-03893-4",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03794-6": {
+      "first_seen": "2026-12-04",
+      "url": "https://www.nature.com/articles/d41586-026-03794-6",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03969-1": {
+      "first_seen": "2026-12-04",
+      "url": "https://www.nature.com/articles/d41586-026-03969-1",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03971-7": {
+      "first_seen": "2026-12-04",
+      "url": "https://www.nature.com/articles/d41586-026-03971-7",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zchjz7u": {
+      "first_seen": "2026-12-04",
+      "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zf3h0k0": {
+      "first_seen": "2026-12-04",
+      "url": "https://www.science.org/content/article/researchers-baffled-u-s-rollout-ultraprocessed-food-definition",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zia03hl": {
+      "first_seen": "2026-12-04",
+      "url": "https://www.science.org/content/article/more-20-000-academic-journals-boast-fake-impact-factors",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zjaoz56": {
+      "first_seen": "2026-12-04",
+      "url": "https://www.science.org/content/article/paralyzing-how-trump-brought-chaos-and-uncertainty-top-research-school",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zjg14jc": {
+      "first_seen": "2026-12-04",
+      "url": "https://www.science.org/content/article/nih-wants-require-grantees-post-their-papers-preprints",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.znhp31a": {
+      "first_seen": "2026-12-04",
+      "url": "https://www.science.org/content/article/quantum-computers-made-superconducting-qubits-reach-milestone",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zpiu9i5": {
+      "first_seen": "2026-12-04",
+      "url": "https://www.science.org/content/article/cephalopods-grow-big-brains-totally-unexpected-way",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/": {
+      "first_seen": "2026-12-04",
+      "url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1150713": {
+      "first_seen": "2026-12-04",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "decision": "kept",
+      "bucket": "ai-method"
+    },
+    "https://www.technologyreview.com/?p=1150807": {
+      "first_seen": "2026-12-04",
+      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1148873": {
+      "first_seen": "2026-12-04",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1148908": {
+      "first_seen": "2026-12-04",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1150629": {
+      "first_seen": "2026-12-04",
+      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/index/how-we-measure-alignment": {
+      "first_seen": "2026-12-04",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/business/customer-stories/intuit": {
+      "first_seen": "2026-12-04",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/business/customer-stories/pillsbury": {
+      "first_seen": "2026-12-04",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "decision": "rejected",
+      "bucket": null
     }
   }
 }
