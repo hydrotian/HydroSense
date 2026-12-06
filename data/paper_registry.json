@@ -150334,6 +150334,16 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.1029/2025gl120784": {
+      "title": "Sedimentary Evidence for Flood‐Driven Sediment Delivery From the Greenland Ice Sheet to Disko Bay Fjords",
+      "journal": "Geophysical Research Letters",
+      "first_seen": "2026-12-06",
+      "sources": [
+        "daily-2026-11-28"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -158789,6 +158799,12 @@
       "timestamp": "2026-12-03T11:13:22.578372",
       "date": "2026-11-25",
       "papers_found": 3
+    },
+    "daily-2026-11-28": {
+      "type": "daily",
+      "timestamp": "2026-12-06T11:07:08.874199",
+      "date": "2026-11-28",
+      "papers_found": 1
     }
   }
 }
