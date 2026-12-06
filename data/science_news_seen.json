@@ -20583,6 +20583,66 @@
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "decision": "rejected",
       "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03994-0": {
+      "first_seen": "2026-12-06",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0",
+      "decision": "kept",
+      "bucket": "ai-method"
+    },
+    "https://www.nature.com/articles/s41467-026-80260-x": {
+      "first_seen": "2026-12-06",
+      "url": "https://www.nature.com/articles/s41467-026-80260-x",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.z0rsi7u": {
+      "first_seen": "2026-12-06",
+      "url": "https://www.science.org/content/article/good-shake-makes-bubbles-unpoppable-engineers-discover",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/": {
+      "first_seen": "2026-12-06",
+      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/": {
+      "first_seen": "2026-12-06",
+      "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/": {
+      "first_seen": "2026-12-06",
+      "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1150892": {
+      "first_seen": "2026-12-06",
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.quantamagazine.org/?p=169775": {
+      "first_seen": "2026-12-06",
+      "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/index/joint-statement-recent-advances-cryptography": {
+      "first_seen": "2026-12-06",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/index/expanding-ai-access-california-government": {
+      "first_seen": "2026-12-06",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "decision": "rejected",
+      "bucket": null
     }
   }
 }
