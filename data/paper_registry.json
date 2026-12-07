@@ -150310,20 +150310,22 @@
       "journal": "Geophysical Research Letters",
       "first_seen": "2026-12-03",
       "sources": [
-        "daily-2026-11-25"
+        "daily-2026-11-25",
+        "weekly-2026-W48"
       ],
-      "appearance_count": 1,
-      "important": false
+      "appearance_count": 2,
+      "important": true
     },
     "10.1029/2026gl125474": {
       "title": "Multidimensional Soil Degradation and Contrasting Functional Recovery After Fire",
       "journal": "Geophysical Research Letters",
       "first_seen": "2026-12-03",
       "sources": [
-        "daily-2026-11-25"
+        "daily-2026-11-25",
+        "weekly-2026-W48"
       ],
-      "appearance_count": 1,
-      "important": false
+      "appearance_count": 2,
+      "important": true
     },
     "10.1029/2026gl126237": {
       "title": "Hydrodynamic Nonlinear Interactions in River-Dominated Deltas: Wax Lake Delta (Louisiana, USA)",
@@ -150331,6 +150333,206 @@
       "first_seen": "2026-12-03",
       "sources": [
         "daily-2026-11-25"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1029/2025wr042446": {
+      "title": "Assessing the Added Value of Earth Observations for Multi-Model Kilometer-Scale Hydrological Modeling Across Contrasting Basins",
+      "journal": "Water Resources Research",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "weekly-2026-W48"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/gmd-19-11351-2026": {
+      "title": "Interactive Land in E3SM Process-Level Models: Impacts of Land-Atmosphere Coupling in SCM and DP-SCREAM",
+      "journal": "Geoscientific Model Development",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "weekly-2026-W48"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1175/jhm-d-26-0052.1": {
+      "title": "Overview of Global Land Data Assimilation System Datasets and Ongoing Development",
+      "journal": "Journal of Hydrometeorology",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "weekly-2026-W48"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/hess-30-7345-2026": {
+      "title": "Physically Anchored Multi-Resolution Neural Operator Framework for Flood Inundation Prediction",
+      "journal": "Hydrology and Earth System Sciences",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "weekly-2026-W48"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1029/2026wr043970": {
+      "title": "Evolutionary Particle Filter Data Assimilation With a Complex Process-Based Hydrologic Model for Enhancing Streamflow Prediction",
+      "journal": "Water Resources Research",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "weekly-2026-W48"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1016/j.jhydrol.2026.136895": {
+      "title": "TP-HM: A Dual-Graph Framework for Hydroclimatic Forecasting over the Tibetan Plateau",
+      "journal": "Journal of Hydrology",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "weekly-2026-W48"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1126/science.aei2575": {
+      "title": "Abrupt Surface Water Decline during 2023-2024 Record Warming",
+      "journal": "Science",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "weekly-2026-W48"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1038/s41467-026-78573-y": {
+      "title": "Increased Moisture Recycling over the Worlds Water Towers during Droughts",
+      "journal": "Nature Communications",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "weekly-2026-W48"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1088/1748-9326/aec617": {
+      "title": "Projection and Uncertainty Quantification of Global Hydrological Drought from a Non-Stationary Perspective",
+      "journal": "Environmental Research Letters",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "weekly-2026-W48"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1029/2026gl126423": {
+      "title": "Vadose Zone Storage and Hydraulic Transmission Govern Groundwater Drought Propagation",
+      "journal": "Geophysical Research Letters",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "weekly-2026-W48"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1088/1748-9326/aec312": {
+      "title": "Attributing Projected Evapotranspiration and Runoff Changes to CO2 Effect Pathways under Increasing Atmospheric CO2 across Global Large River Basins",
+      "journal": "Environmental Research Letters",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "weekly-2026-W48"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/hess-30-7265-2026": {
+      "title": "Climate Change Intensifies Hydrological Seasonality in Denmark: Insights from an Integrated Model Assessment",
+      "journal": "Hydrology and Earth System Sciences",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "weekly-2026-W48"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1175/jcli-d-25-0519.1": {
+      "title": "The Shift from Dry to Warm Dominance in Snow Drought on the Tibetan Plateau",
+      "journal": "Journal of Climate",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "weekly-2026-W48"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/hess-30-7225-2026": {
+      "title": "Multi-Year Convection-Permitting Irrigation Impacts across the European Continent",
+      "journal": "Hydrology and Earth System Sciences",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "weekly-2026-W48"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1029/2026wr044278": {
+      "title": "DamSustain: A Flexible Framework for Large-Scale Vector-Based Modeling and Direct Reservoir Optimization",
+      "journal": "Water Resources Research",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "weekly-2026-W48"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/gmd-19-11419-2026": {
+      "title": "A Raster-Vector Framework for Multi-Scale Hydrological-Hydraulic Modeling across Large Domains",
+      "journal": "Geoscientific Model Development",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "weekly-2026-W48"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/hess-30-7197-2026": {
+      "title": "New Insights from Fully-Integrated Surface-Subsurface Hydrological Modeling in High-Elevation Glaciated Environments",
+      "journal": "Hydrology and Earth System Sciences",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "weekly-2026-W48"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1029/2026wr044943": {
+      "title": "Extending Bulletin 17C Using the Generalized Method of Moments",
+      "journal": "Water Resources Research",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "weekly-2026-W48"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1029/2025wr042972": {
+      "title": "RETRACE: A Retrospective Streamflow Reconstruction Framework",
+      "journal": "Water Resources Research",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "weekly-2026-W48"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1038/s44592-026-00002-7": {
+      "title": "Observability Limits in Isotope Ecohydrology",
+      "journal": "npj Hydrosphere",
+      "first_seen": "2026-12-07",
+      "sources": [
+        "weekly-2026-W48"
       ],
       "appearance_count": 1,
       "important": false
@@ -158795,6 +158997,29 @@
       "timestamp": "2026-12-07T11:07:16.876818",
       "date": "2026-11-29",
       "papers_found": 0
+    },
+    "weekly-2026-W48": {
+      "type": "weekly",
+      "timestamp": "2026-12-07T11:23:19.927281",
+      "date": "2026-12-07",
+      "topics": [
+        "hydrology",
+        "hydrologic model",
+        "river",
+        "runoff",
+        "streamflow",
+        "reservoir",
+        "water management",
+        "flood",
+        "drought",
+        "seasonal",
+        "land surface model",
+        "climate change",
+        "hydropower",
+        "surface water",
+        "irrigation",
+        "earth system model"
+      ]
     }
   }
 }
