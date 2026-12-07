@@ -150348,7 +150348,7 @@
       "important": false
     },
     "10.5194/gmd-19-11351-2026": {
-      "title": "Interactive Land in E3SM Process-Level Models: Impacts of Land-Atmosphere Coupling in SCM and DP-SCREAM",
+      "title": "Interactive Land in E3SM Process-Level Models",
       "journal": "Geoscientific Model Development",
       "first_seen": "2026-12-07",
       "sources": [
@@ -150378,7 +150378,7 @@
       "important": false
     },
     "10.1029/2026wr043970": {
-      "title": "Evolutionary Particle Filter Data Assimilation With a Complex Process-Based Hydrologic Model for Enhancing Streamflow Prediction",
+      "title": "Evolutionary Particle Filter Data Assimilation With a Complex Process-Based Hydrologic Model",
       "journal": "Water Resources Research",
       "first_seen": "2026-12-07",
       "sources": [
@@ -150438,7 +150438,7 @@
       "important": false
     },
     "10.1088/1748-9326/aec312": {
-      "title": "Attributing Projected Evapotranspiration and Runoff Changes to CO2 Effect Pathways under Increasing Atmospheric CO2 across Global Large River Basins",
+      "title": "Attributing Projected Evapotranspiration and Runoff Changes to CO2 Effect Pathways",
       "journal": "Environmental Research Letters",
       "first_seen": "2026-12-07",
       "sources": [
@@ -150448,7 +150448,7 @@
       "important": false
     },
     "10.5194/hess-30-7265-2026": {
-      "title": "Climate Change Intensifies Hydrological Seasonality in Denmark: Insights from an Integrated Model Assessment",
+      "title": "Climate Change Intensifies Hydrological Seasonality in Denmark",
       "journal": "Hydrology and Earth System Sciences",
       "first_seen": "2026-12-07",
       "sources": [
@@ -159000,7 +159000,7 @@
     },
     "weekly-2026-W48": {
       "type": "weekly",
-      "timestamp": "2026-12-07T11:23:19.927281",
+      "timestamp": "2026-12-07T11:24:31.559429",
       "date": "2026-12-07",
       "topics": [
         "hydrology",
