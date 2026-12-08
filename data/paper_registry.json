@@ -150412,10 +150412,11 @@
       "journal": "Nature Communications",
       "first_seen": "2026-12-07",
       "sources": [
-        "weekly-2026-W48"
+        "weekly-2026-W48",
+        "daily-2026-11-30"
       ],
-      "appearance_count": 1,
-      "important": false
+      "appearance_count": 2,
+      "important": true
     },
     "10.1088/1748-9326/aec617": {
       "title": "Projection and Uncertainty Quantification of Global Hydrological Drought from a Non-Stationary Perspective",
@@ -159020,6 +159021,12 @@
         "irrigation",
         "earth system model"
       ]
+    },
+    "daily-2026-11-30": {
+      "type": "daily",
+      "timestamp": "2026-12-08T11:08:13.574721",
+      "date": "2026-11-30",
+      "papers_found": 1
     }
   }
 }
