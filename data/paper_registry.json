@@ -150536,6 +150536,16 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.1073/pnas.2529053123": {
+      "title": "Common Era temperature variability for two seasons in Tasmania, southern Australia",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "first_seen": "2026-12-09",
+      "sources": [
+        "daily-2026-12-01"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -159020,6 +159030,12 @@
         "irrigation",
         "earth system model"
       ]
+    },
+    "daily-2026-12-01": {
+      "type": "daily",
+      "timestamp": "2026-12-09T11:08:21.256765",
+      "date": "2026-12-01",
+      "papers_found": 1
     }
   }
 }
