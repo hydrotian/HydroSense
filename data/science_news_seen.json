@@ -20643,6 +20643,294 @@
       "url": "https://www.nature.com/articles/s41467-026-80260-x",
       "decision": "rejected",
       "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03991-3": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.nature.com/articles/d41586-026-03991-3",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03758-w": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.nature.com/articles/d41586-026-03758-w",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04034-7": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.nature.com/articles/d41586-026-04034-7",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04041-8": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.nature.com/articles/d41586-026-04041-8",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03850-1": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.nature.com/articles/d41586-026-03850-1",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03855-w": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.nature.com/articles/d41586-026-03855-w",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04063-2": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.nature.com/articles/d41586-026-04063-2",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11471-x": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.nature.com/articles/s41586-026-11471-x",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04009-8": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.nature.com/articles/d41586-026-04009-8",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04030-x": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.nature.com/articles/d41586-026-04030-x",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04042-7": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.nature.com/articles/d41586-026-04042-7",
+      "decision": "kept",
+      "bucket": "cross-discipline"
+    },
+    "https://www.nature.com/articles/s41586-026-11529-w": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.nature.com/articles/s41586-026-11529-w",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s42003-026-11413-3": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.nature.com/articles/s42003-026-11413-3",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41592-026-03392-4": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.nature.com/articles/s41592-026-03392-4",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41592-026-03388-0": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.nature.com/articles/s41592-026-03388-0",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41551-026-01848-8": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.nature.com/articles/s41551-026-01848-8",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41467-026-80211-6": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.nature.com/articles/s41467-026-80211-6",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41467-026-80285-2": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.nature.com/articles/s41467-026-80285-2",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41467-026-79681-5": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.nature.com/articles/s41467-026-79681-5",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41467-026-79653-9": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.nature.com/articles/s41467-026-79653-9",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.z6pauv4": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.science.org/content/article/many-more-victims-nuclear-tests-french-polynesia-set-receive-compensation",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.z6tdbch": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.science.org/content/article/can-injections-mitochondria-combat-aging-and-disease-bold-idea-faces-skepticism",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zi8d2mp": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.science.org/content/article/dough-blobs-unearthed-amazon-reveal-residents-made-bread-hundreds-years-ago",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zii8mkx": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.science.org/content/article/did-1977-russian-flu-really-kill-700-000-people",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.znk8ddi": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.science.org/content/article/crackdown-flimsy-health-survey-papers-makes-dent",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zr8lf3t": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.science.org/content/article/simple-cheap-treatment-cuts-cholera-risk-children",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zxc56dw": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.science.org/content/article/new-telescope-data-complicate-search-life-saturn-s-moon",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/": {
+      "first_seen": "2026-12-11",
+      "url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/": {
+      "first_seen": "2026-12-11",
+      "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/": {
+      "first_seen": "2026-12-11",
+      "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/": {
+      "first_seen": "2026-12-11",
+      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/": {
+      "first_seen": "2026-12-11",
+      "url": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1152143": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1152260": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1152196": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1152063": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1151901": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1148896": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1151930": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.quantamagazine.org/?p=169884": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+      "decision": "kept",
+      "bucket": "ai-method"
+    },
+    "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/": {
+      "first_seen": "2026-12-11",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/": {
+      "first_seen": "2026-12-11",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/index/investing-in-san-francisco-housing": {
+      "first_seen": "2026-12-11",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/index/honoring-human-rights-defenders": {
+      "first_seen": "2026-12-11",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/policies/au-privacy-information": {
+      "first_seen": "2026-12-11",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
+      "first_seen": "2026-12-11",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/index/violence-interventions-in-chatgpt": {
+      "first_seen": "2026-12-11",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/index/mazda-openai-automotive-design-astra": {
+      "first_seen": "2026-12-11",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "decision": "rejected",
+      "bucket": null
     }
   }
 }

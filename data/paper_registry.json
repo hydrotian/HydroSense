@@ -150536,6 +150536,16 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.1073/pnas.2633835123": {
+      "title": "Cave deposits reveal an unprecedented July 2021 Henan flood in a 7,200-y context",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "first_seen": "2026-12-11",
+      "sources": [
+        "daily-2026-12-03"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -159020,6 +159030,12 @@
         "irrigation",
         "earth system model"
       ]
+    },
+    "daily-2026-12-03": {
+      "type": "daily",
+      "timestamp": "2026-12-11T11:08:49.355117",
+      "date": "2026-12-03",
+      "papers_found": 1
     }
   }
 }
