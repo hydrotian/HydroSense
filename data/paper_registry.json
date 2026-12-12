@@ -150546,6 +150546,26 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.1073/pnas.2600085123": {
+      "title": "Metabolic network modeling of heterotrophic bacteria for ocean biogeochemistry",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "daily-2026-12-04"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1073/pnas.2614874123": {
+      "title": "Contrasting skewness and fattening of meander bends in alluvial and bedrock rivers: A wavelet-based analysis",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "first_seen": "2026-12-12",
+      "sources": [
+        "daily-2026-12-04"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -159036,6 +159056,12 @@
       "timestamp": "2026-12-11T11:08:49.355117",
       "date": "2026-12-03",
       "papers_found": 1
+    },
+    "daily-2026-12-04": {
+      "type": "daily",
+      "timestamp": "2026-12-12T11:09:21.567540",
+      "date": "2026-12-04",
+      "papers_found": 2
     }
   }
 }
