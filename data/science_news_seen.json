@@ -20931,6 +20931,42 @@
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "decision": "rejected",
       "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04039-2": {
+      "first_seen": "2026-12-14",
+      "url": "https://www.nature.com/articles/d41586-026-04039-2",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03458-5": {
+      "first_seen": "2026-12-14",
+      "url": "https://www.nature.com/articles/d41586-026-03458-5",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41467-026-80345-7": {
+      "first_seen": "2026-12-14",
+      "url": "https://www.nature.com/articles/s41467-026-80345-7",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41467-026-79853-3": {
+      "first_seen": "2026-12-14",
+      "url": "https://www.nature.com/articles/s41467-026-79853-3",
+      "decision": "kept",
+      "bucket": "cross-discipline"
+    },
+    "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/": {
+      "first_seen": "2026-12-14",
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1152751": {
+      "first_seen": "2026-12-14",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "decision": "rejected",
+      "bucket": null
     }
   }
 }
