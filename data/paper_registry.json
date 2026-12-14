@@ -150546,6 +150546,326 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.1016/j.fmre.2026.10.022": {
+      "title": "Hydrological drought transmission across hierarchical river networks in sub-basins of the Yellow River basin",
+      "journal": "Fundamental Research",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.22230/jwsm.2026v8n2a73": {
+      "title": "Quantifying Stage-Discharge Relationships for Producing Streamflow Data",
+      "journal": "Journal of Water and Streams Management",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1016/j.ejrh.2026.104218": {
+      "title": "Climate change intensifies the seasonality of groundwater recharge in Belgium",
+      "journal": "Journal of Hydrology: Regional Studies",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1371/journal.pwat.0000632": {
+      "title": "Response of streamflow and groundwater systems in Colorado River basin headwaters to projected climate change",
+      "journal": "PLOS Water",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1088/1748-9326/aec0b7": {
+      "title": "Supercharged flood hazard potential fueled by compounding trends in climate and irrigation",
+      "journal": "Environmental Research Letters",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1007/s10584-026-04348-5": {
+      "title": "Hotspots of droughts and floods under climate change in South America",
+      "journal": "Climatic Change",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/essd-18-9137-2026": {
+      "title": "CAMELS-KR: catchment attributes, meteorology, and streamflow for large-sample hydrology in South Korea",
+      "journal": "Earth System Science Data",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1016/j.jhydrol.2026.136908": {
+      "title": "Cumulative effects of nature-based solutions on future urban hydrology",
+      "journal": "Journal of Hydrology",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1007/s10040-026-03233-w": {
+      "title": "Integrated climate, pumping, and surface-water controls on groundwater dynamics in an unconfined aquifer",
+      "journal": "Hydrogeology Journal",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1111/1752-1688.70180": {
+      "title": "Benchmarking National Water Model Performance for Hydrologic Extremes",
+      "journal": "JAWRA",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1016/j.envsoft.2026.107274": {
+      "title": "Hybrid machine learning models for enhancing the hydrological process understanding of lowland catchment",
+      "journal": "Environmental Modelling & Software",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1016/j.envsoft.2026.107263": {
+      "title": "Knowledge integration and decision-support evaluation in spatio-temporal graph neural networks for hydrological and flood modelling",
+      "journal": "Environmental Modelling & Software",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.2166/wcc.2026.327": {
+      "title": "Quantifying water availability in hydrologically ungauged transboundary basins of Ethiopia",
+      "journal": "Journal of Water and Climate Change",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.2166/wcc.2026.330": {
+      "title": "Simulating hydrological and thermal responses to groundwater pumping and riparian canopy under changing climate conditions",
+      "journal": "Journal of Water and Climate Change",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1038/s43247-026-04181-9": {
+      "title": "Runoff biases affect confidence in CMIP6 projections of the Colorado River flow",
+      "journal": "Communications Earth & Environment",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/hess-30-7521-2026": {
+      "title": "European runoff drought event types: from historical classification to projected future changes",
+      "journal": "Hydrology and Earth System Sciences",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/hess-30-7433-2026": {
+      "title": "SPatial Efficiency And Kmoments (SPEAK): evaluating spatial consistency in (semi)distributed rainfall-runoff models",
+      "journal": "Hydrology and Earth System Sciences",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1080/02626667.2026.2774251": {
+      "title": "Evolving Flood Dynamics in Khyber Pakhtunkhwa (KP) Province, Pakistan",
+      "journal": "Hydrological Sciences Journal",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1016/j.jhydrol.2026.136949": {
+      "title": "Performance and applicability conditions of a process-guided deep learning model for streamflow prediction in snow-influenced ungauged basins",
+      "journal": "Journal of Hydrology",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/hess-30-7571-2026": {
+      "title": "Quantifying within-catchment spatial variability of hydrological droughts in cold, humid regions",
+      "journal": "Hydrology and Earth System Sciences",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1088/1748-9326/aec4f4": {
+      "title": "Mitigating downstream thermal stress and hydropeaking through reservoir operation in Alpine systems",
+      "journal": "Environmental Research Letters",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.28991/esj-2026-010-06-04": {
+      "title": "Deep Reinforcement Learning for Safe and Efficient Multi-Objective Operation of Hydropower Reservoirs",
+      "journal": "Emerging Science Journal",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1061/jhyeff.heeng-7121": {
+      "title": "Real-Time Dynamic Control Method for Flood-Season Operating Water Level in the Three Gorges Reservoir",
+      "journal": "Journal of Hydrologic Engineering",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1002/qj.70350": {
+      "title": "Ancillary data for land surface modelling: Current status and future perspectives",
+      "journal": "Quarterly Journal of the Royal Meteorological Society",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1029/2026ms006068": {
+      "title": "Improved Plant Winter Nitrogen Uptake Simulation for Northern Temperate Forests in the E3SM Land Model",
+      "journal": "Journal of Advances in Modeling Earth Systems",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1029/2026jd046900": {
+      "title": "The Role of Land-Atmosphere Coupling in Arctic Shrub Cover Impact on Arctic Climate",
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1029/2025jg009406": {
+      "title": "Performance Tradeoffs in the Calibration Protocol of a Reduced-Complexity Earth System Model",
+      "journal": "Journal of Geophysical Research: Biogeosciences",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/hess-30-7505-2026": {
+      "title": "Response characterization of cosmic-ray neutron sensors in neutron metrology reference fields",
+      "journal": "Hydrology and Earth System Sciences",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/tc-20-7237-2026": {
+      "title": "From snowdepth to streamflow: reducing snowfall uncertainty in Alpine headwaters with Sentinel-1-based snowdepth retrievals",
+      "journal": "The Cryosphere",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/hess-30-7475-2026": {
+      "title": "A hierarchical hydrological knowledge-guided attention network for groundwater depth prediction",
+      "journal": "Hydrology and Earth System Sciences",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/hess-30-7625-2026": {
+      "title": "Multi-Sensor Evidence of Mountain-to-Basin Aquifer Connectivity from Seasonal Hydrologic Dynamics",
+      "journal": "Hydrology and Earth System Sciences",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1007/s43832-026-00470-8": {
+      "title": "Downscaling dekadal WaPOR actual evapotranspiration from 300 to 20 m for irrigation monitoring",
+      "journal": "Remote Sensing in Ecology and Conservation",
+      "first_seen": "2026-12-14",
+      "sources": [
+        "weekly-2026-W49"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -159042,6 +159362,29 @@
       "timestamp": "2026-12-14T11:05:51.598089",
       "date": "2026-12-06",
       "papers_found": 0
+    },
+    "weekly-2026-W49": {
+      "type": "weekly",
+      "timestamp": "2026-12-14T11:20:36.301356",
+      "date": "2026-12-14",
+      "topics": [
+        "hydrology",
+        "hydrologic model",
+        "river",
+        "runoff",
+        "streamflow",
+        "reservoir",
+        "water management",
+        "flood",
+        "drought",
+        "seasonal",
+        "land surface model",
+        "climate change",
+        "hydropower",
+        "surface water",
+        "irrigation",
+        "earth system model"
+      ]
     }
   }
 }
