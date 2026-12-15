@@ -150546,6 +150546,36 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.1073/pnas.2627100123": {
+      "title": "Strong yet hidden changes in riverine floods across the globe",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "daily-2026-12-07"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1073/pnas.2600851123": {
+      "title": "Half of atoll land becomes unsafe under half a meter of sea level rise due to wave-driven flooding",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "daily-2026-12-07"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1073/pnas.2611407123": {
+      "title": "Private value of mangrove coastal protection benefits",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "first_seen": "2026-12-15",
+      "sources": [
+        "daily-2026-12-07"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -159036,6 +159066,12 @@
       "timestamp": "2026-12-11T11:08:49.355117",
       "date": "2026-12-03",
       "papers_found": 1
+    },
+    "daily-2026-12-07": {
+      "type": "daily",
+      "timestamp": "2026-12-15T11:09:18.509729",
+      "date": "2026-12-07",
+      "papers_found": 3
     }
   }
 }
