@@ -20931,6 +20931,168 @@
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "decision": "rejected",
       "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11525-0": {
+      "first_seen": "2026-12-15",
+      "url": "https://www.nature.com/articles/s41586-026-11525-0",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11527-y": {
+      "first_seen": "2026-12-15",
+      "url": "https://www.nature.com/articles/s41586-026-11527-y",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11517-0": {
+      "first_seen": "2026-12-15",
+      "url": "https://www.nature.com/articles/s41586-026-11517-0",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04090-z": {
+      "first_seen": "2026-12-15",
+      "url": "https://www.nature.com/articles/d41586-026-04090-z",
+      "decision": "kept",
+      "bucket": "ai-method"
+    },
+    "https://www.nature.com/articles/d41586-026-04039-2": {
+      "first_seen": "2026-12-15",
+      "url": "https://www.nature.com/articles/d41586-026-04039-2",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03984-2": {
+      "first_seen": "2026-12-15",
+      "url": "https://www.nature.com/articles/d41586-026-03984-2",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04079-8": {
+      "first_seen": "2026-12-15",
+      "url": "https://www.nature.com/articles/d41586-026-04079-8",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04037-4": {
+      "first_seen": "2026-12-15",
+      "url": "https://www.nature.com/articles/d41586-026-04037-4",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04038-3": {
+      "first_seen": "2026-12-15",
+      "url": "https://www.nature.com/articles/d41586-026-04038-3",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04033-8": {
+      "first_seen": "2026-12-15",
+      "url": "https://www.nature.com/articles/d41586-026-04033-8",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03458-5": {
+      "first_seen": "2026-12-15",
+      "url": "https://www.nature.com/articles/d41586-026-03458-5",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zef5w7j": {
+      "first_seen": "2026-12-15",
+      "url": "https://www.science.org/content/article/first-all-white-adult-panda-spotted-wild",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/": {
+      "first_seen": "2026-12-15",
+      "url": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/": {
+      "first_seen": "2026-12-15",
+      "url": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/": {
+      "first_seen": "2026-12-15",
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1152972": {
+      "first_seen": "2026-12-15",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1152838": {
+      "first_seen": "2026-12-15",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1152778": {
+      "first_seen": "2026-12-15",
+      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1152751": {
+      "first_seen": "2026-12-15",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.quantamagazine.org/?p=169943": {
+      "first_seen": "2026-12-15",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/index/norad-tracks-santa-2026": {
+      "first_seen": "2026-12-15",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/index/meet-skydive": {
+      "first_seen": "2026-12-15",
+      "url": "https://openai.com/index/meet-skydive",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/index/preserving-human-understanding": {
+      "first_seen": "2026-12-15",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/index/is-insurance-the-answer": {
+      "first_seen": "2026-12-15",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/business/customer-stories/mixi-codex": {
+      "first_seen": "2026-12-15",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
+      "first_seen": "2026-12-15",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
+      "first_seen": "2026-12-15",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "decision": "rejected",
+      "bucket": null
     }
   }
 }
