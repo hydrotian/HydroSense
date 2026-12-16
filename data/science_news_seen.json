@@ -21093,6 +21093,198 @@
       "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "decision": "rejected",
       "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04032-9": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.nature.com/articles/d41586-026-04032-9",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04088-7": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.nature.com/articles/d41586-026-04088-7",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04086-9": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.nature.com/articles/d41586-026-04086-9",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04089-6": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.nature.com/articles/d41586-026-04089-6",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03728-2": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.nature.com/articles/d41586-026-03728-2",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04087-8": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.nature.com/articles/d41586-026-04087-8",
+      "decision": "kept",
+      "bucket": "cross-discipline"
+    },
+    "https://www.nature.com/articles/s41586-026-11514-3": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.nature.com/articles/s41586-026-11514-3",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04069-w": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.nature.com/articles/d41586-026-04069-w",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04040-9": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.nature.com/articles/d41586-026-04040-9",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04036-5": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.nature.com/articles/d41586-026-04036-5",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03979-z": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.nature.com/articles/d41586-026-03979-z",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41592-026-03410-5": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.nature.com/articles/s41592-026-03410-5",
+      "decision": "kept",
+      "bucket": "cross-discipline"
+    },
+    "https://www.science.org/doi/10.1126/science.z3f4uuh": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.science.org/content/article/china-neuroscientist-quest-spot-dyslexia-early",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.z4svzph": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.science.org/content/article/neural-mechanism-hot-flashes-pinned-down-mouse-study",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.z4zn20b": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.za4sgh3": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.science.org/content/article/evidence-we-age-bursts-may-be-statistical-illusion",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zaznuxt": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.science.org/content/article/earth-s-ancient-magnetic-field-was-nearly-strong-today-s",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zn7om3n": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.science.org/content/article/ai-sniffs-out-hundreds-papers-data-cooked-random-number-generators",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zqxebpl": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.science.org/content/article/nature-retracts-chinese-gene-editing-paper-linked-girl-s-death",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zz3xtdf": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.science.org/content/article/naked-mole-rats-can-breathe-through-their-skin",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/": {
+      "first_seen": "2026-12-16",
+      "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/": {
+      "first_seen": "2026-12-16",
+      "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1153290": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1152991": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/": {
+      "first_seen": "2026-12-16",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/": {
+      "first_seen": "2026-12-16",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "decision": "kept",
+      "bucket": "ai-method"
+    },
+    "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/": {
+      "first_seen": "2026-12-16",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
+      "first_seen": "2026-12-16",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/index/dynamic-weird-machine-programming": {
+      "first_seen": "2026-12-16",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/index/the-judgement-bubble": {
+      "first_seen": "2026-12-16",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/index/enterprise-ai-in-2027": {
+      "first_seen": "2026-12-16",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/business/customer-stories/meesho-code-review-codex": {
+      "first_seen": "2026-12-16",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "decision": "rejected",
+      "bucket": null
     }
   }
 }
