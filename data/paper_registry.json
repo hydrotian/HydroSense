@@ -150576,6 +150576,26 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.1073/pnas.2628740123": {
+      "title": "Increased US tropical cyclone risk in the wake of a \"super\" El Niño event",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "daily-2026-12-08"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1038/s41467-026-80535-3": {
+      "title": "Climate-impact science still has an internal-variability blind spot",
+      "journal": "Nature Communications",
+      "first_seen": "2026-12-16",
+      "sources": [
+        "daily-2026-12-08"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -159072,6 +159092,12 @@
       "timestamp": "2026-12-15T11:09:18.509729",
       "date": "2026-12-07",
       "papers_found": 3
+    },
+    "daily-2026-12-08": {
+      "type": "daily",
+      "timestamp": "2026-12-16T11:11:06.577712",
+      "date": "2026-12-08",
+      "papers_found": 2
     }
   }
 }
