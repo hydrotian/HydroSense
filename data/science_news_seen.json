@@ -21285,6 +21285,444 @@
       "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "decision": "rejected",
       "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04072-1": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-04072-1",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04134-4": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-04134-4",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03860-z": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-03860-z",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04075-y": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-04075-y",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11526-z": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11526-z",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04137-1": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-04137-1",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04076-x": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-04076-x",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03981-5": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-03981-5",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04043-6": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-04043-6",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03861-y": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-03861-y",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04138-0": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-04138-0",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04102-y": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-04102-y",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03687-8": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-03687-8",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04074-z": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-04074-z",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03701-z": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-03701-z",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03857-8": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-03857-8",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03982-4": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-03982-4",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04044-5": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-04044-5",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04047-2": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-04047-2",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03690-z": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-03690-z",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04035-6": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-04035-6",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03936-w": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-03936-w",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04052-5": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-04052-5",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04104-w": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-04104-w",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03955-7": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-03955-7",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03856-9": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-03856-9",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04111-x": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-04111-x",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11416-4": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11416-4",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11390-x": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11390-x",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11395-6": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11395-6",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11430-6": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11430-6",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11367-w": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11367-w",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11426-2": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11426-2",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11398-3": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11398-3",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11381-y": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11381-y",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11438-y": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11438-y",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11440-4": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11440-4",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11405-7": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11405-7",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11424-4": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11424-4",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11443-1": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11443-1",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11372-z": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11372-z",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11349-y": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11349-y",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11450-2": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11450-2",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11434-2": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11434-2",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11382-x": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11382-x",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11422-6": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11422-6",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11394-7": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11394-7",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11418-2": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11418-2",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11446-y": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11446-y",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11366-x": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11366-x",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11425-3": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11425-3",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11373-y": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11373-y",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11378-7": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11378-7",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11413-7": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11413-7",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11314-9": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11314-9",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11432-4": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11432-4",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11371-0": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11371-0",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11437-z": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.nature.com/articles/s41586-026-11437-z",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zkzgc8s": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.science.org/content/article/ancient-peruvians-built-big-withstand-and-benefit-el-niño",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zm5b6lh": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.science.org/content/article/openai-foundation-emerges-major-funder-biomedical-research",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zpbbxzb": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.science.org/content/article/human-pathogen-takes-violent-approach-invading-our-cellular-command-centers",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zxo5mcg": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.science.org/content/article/our-favorite-online-news-stories-2026",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zzdmz35": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.science.org/content/article/cryptographers-sound-alarm-ai-firms-limit-access-frontier-models",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1153367": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1148243": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1153039": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1148691": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1148156": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.quantamagazine.org/?p=170046": {
+      "first_seen": "2026-12-17",
+      "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/": {
+      "first_seen": "2026-12-17",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/": {
+      "first_seen": "2026-12-17",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/business/customer-stories/perfectted": {
+      "first_seen": "2026-12-17",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
+      "first_seen": "2026-12-17",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "decision": "rejected",
+      "bucket": null
     }
   }
 }
