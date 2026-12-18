@@ -21723,6 +21723,150 @@
       "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "decision": "rejected",
       "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04132-6": {
+      "first_seen": "2026-12-18",
+      "url": "https://www.nature.com/articles/d41586-026-04132-6",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04022-x": {
+      "first_seen": "2026-12-18",
+      "url": "https://www.nature.com/articles/d41586-026-04022-x",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03873-8": {
+      "first_seen": "2026-12-18",
+      "url": "https://www.nature.com/articles/d41586-026-03873-8",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04053-4": {
+      "first_seen": "2026-12-18",
+      "url": "https://www.nature.com/articles/d41586-026-04053-4",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03975-3": {
+      "first_seen": "2026-12-18",
+      "url": "https://www.nature.com/articles/d41586-026-03975-3",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04158-w": {
+      "first_seen": "2026-12-18",
+      "url": "https://www.nature.com/articles/d41586-026-04158-w",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04156-y": {
+      "first_seen": "2026-12-18",
+      "url": "https://www.nature.com/articles/d41586-026-04156-y",
+      "decision": "kept",
+      "bucket": "ai-method"
+    },
+    "https://www.nature.com/articles/s41586-026-11536-x": {
+      "first_seen": "2026-12-18",
+      "url": "https://www.nature.com/articles/s41586-026-11536-x",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04116-6": {
+      "first_seen": "2026-12-18",
+      "url": "https://www.nature.com/articles/d41586-026-04116-6",
+      "decision": "kept",
+      "bucket": "ai-method"
+    },
+    "https://www.nature.com/articles/s43588-026-01107-5": {
+      "first_seen": "2026-12-18",
+      "url": "https://www.nature.com/articles/s43588-026-01107-5",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s43588-026-01098-3": {
+      "first_seen": "2026-12-18",
+      "url": "https://www.nature.com/articles/s43588-026-01098-3",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.z3d73cq": {
+      "first_seen": "2026-12-18",
+      "url": "https://www.science.org/content/article/new-brain-stimulation-approach-could-create-richer-visual-experiences-blind-people",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.z5f0zpd": {
+      "first_seen": "2026-12-18",
+      "url": "https://www.science.org/content/article/breakthrough-2026",
+      "decision": "kept",
+      "bucket": "ai-method"
+    },
+    "https://www.science.org/doi/10.1126/science.zbm2s23": {
+      "first_seen": "2026-12-18",
+      "url": "https://www.science.org/content/article/u-s-company-moves-fix-sickle-cell-disease-mutations-directly-patients",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zhuwagv": {
+      "first_seen": "2026-12-18",
+      "url": "https://www.science.org/content/article/meet-scientists-checking-health-claims-rfk-s-favorite-peptides",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zmwsw6s": {
+      "first_seen": "2026-12-18",
+      "url": "https://www.science.org/content/article/these-giant-sail-backed-dinosaurs-bit-each-other-face",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/": {
+      "first_seen": "2026-12-18",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/": {
+      "first_seen": "2026-12-18",
+      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1153942": {
+      "first_seen": "2026-12-18",
+      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1154010": {
+      "first_seen": "2026-12-18",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1153912": {
+      "first_seen": "2026-12-18",
+      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1153824": {
+      "first_seen": "2026-12-18",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1153529": {
+      "first_seen": "2026-12-18",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/index/global-post-election-report": {
+      "first_seen": "2026-12-18",
+      "url": "https://openai.com/index/global-post-election-report",
+      "decision": "rejected",
+      "bucket": null
     }
   }
 }

@@ -150596,6 +150596,26 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.1073/pnas.2611696123": {
+      "title": "Minimally disturbed terrestrial ecosystems continued to function as carbon sinks during 2000–2024",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "daily-2026-12-18"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1029/2026gl125900": {
+      "title": "Dominant Pathways of Anomalous Terrestrial Water Storage Loss",
+      "journal": "Geophysical Research Letters",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "daily-2026-12-18"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -159104,6 +159124,12 @@
       "timestamp": "2026-12-17T11:09:50.897918",
       "date": "2026-12-09",
       "papers_found": 0
+    },
+    "daily-2026-12-18": {
+      "type": "daily",
+      "timestamp": "2026-12-18T11:07:03.427332",
+      "date": "2026-12-18",
+      "papers_found": 2
     }
   }
 }
