@@ -21867,6 +21867,210 @@
       "url": "https://openai.com/index/global-post-election-report",
       "decision": "rejected",
       "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11216-w": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.nature.com/articles/s41586-026-11216-w",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04046-3": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.nature.com/articles/d41586-026-04046-3",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41586-026-11410-w": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.nature.com/articles/s41586-026-11410-w",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04172-y": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.nature.com/articles/d41586-026-04172-y",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04162-0": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.nature.com/articles/d41586-026-04162-0",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04091-y": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.nature.com/articles/d41586-026-04091-y",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04073-0": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.nature.com/articles/d41586-026-04073-0",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03778-6": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.nature.com/articles/d41586-026-03778-6",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-03912-4": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.nature.com/articles/d41586-026-03912-4",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04094-9": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.nature.com/articles/d41586-026-04094-9",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04106-8": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.nature.com/articles/d41586-026-04106-8",
+      "decision": "kept",
+      "bucket": "ai-method"
+    },
+    "https://www.nature.com/articles/d41586-026-04144-2": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.nature.com/articles/d41586-026-04144-2",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s43588-026-01104-8": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.nature.com/articles/s43588-026-01104-8",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s41467-026-81144-w": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.nature.com/articles/s41467-026-81144-w",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.nature.com/articles/s42003-026-11629-3": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.nature.com/articles/s42003-026-11629-3",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.z09k7ub": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.science.org/content/article/uv-light-reveals-hidden-glowing-world-fossil-leaves",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zayksky": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.science.org/content/article/scientists-discover-entire-family-weird-particles-called-tetraquarks",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zfskq6k": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.science.org/content/article/mischievous-mathematician-creates-physical-objects-defy-intuition",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zq5ngld": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zr6hoog": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.science.org/content/article/giant-experiment-will-give-endangered-fish-new-migration-route-through-massive-sea-wall",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zreufxy": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/": {
+      "first_seen": "2026-12-19",
+      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/": {
+      "first_seen": "2026-12-19",
+      "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/": {
+      "first_seen": "2026-12-19",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/": {
+      "first_seen": "2026-12-19",
+      "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1154095": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.quantamagazine.org/?p=170125": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/index/human-oversight-of-ai-research": {
+      "first_seen": "2026-12-19",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "decision": "kept",
+      "bucket": "ai-method"
+    },
+    "https://openai.com/index/how-we-built-intelligent-ui": {
+      "first_seen": "2026-12-19",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/index/introducing-gpt-live-1-2": {
+      "first_seen": "2026-12-19",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/business/customer-stories/abundance-wealth-counselors": {
+      "first_seen": "2026-12-19",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/business/customer-stories/qodo": {
+      "first_seen": "2026-12-19",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/index/market-beyond-your-means": {
+      "first_seen": "2026-12-19",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://openai.com/index/faster-inference-with-etched": {
+      "first_seen": "2026-12-19",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "decision": "rejected",
+      "bucket": null
     }
   }
 }
