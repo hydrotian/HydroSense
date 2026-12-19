@@ -150616,6 +150616,16 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.1038/s41558-026-02809-4": {
+      "title": "Limiting global warming can avoid tipping points for Antarctica’s two largest ice shelves",
+      "journal": "Nature Climate Change",
+      "first_seen": "2026-12-19",
+      "sources": [
+        "daily-2026-12-19"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -159130,6 +159140,12 @@
       "timestamp": "2026-12-18T11:07:03.427332",
       "date": "2026-12-18",
       "papers_found": 2
+    },
+    "daily-2026-12-19": {
+      "type": "daily",
+      "timestamp": "2026-12-19T11:07:00.072657",
+      "date": "2026-12-19",
+      "papers_found": 1
     }
   }
 }
