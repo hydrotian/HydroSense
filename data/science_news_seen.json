@@ -22071,6 +22071,12 @@
       "url": "https://openai.com/index/faster-inference-with-etched",
       "decision": "rejected",
       "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04164-y": {
+      "first_seen": "2026-12-20",
+      "url": "https://www.nature.com/articles/d41586-026-04164-y",
+      "decision": "rejected",
+      "bucket": null
     }
   }
 }
