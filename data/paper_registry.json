@@ -150656,6 +150656,196 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.5194/hess-30-7691-2026": {
+      "title": "Extracting interpretable representation of catchment hydrological processes with deep learning",
+      "journal": "Hydrology and earth system sciences",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "weekly-2026-W50"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1016/j.envsoft.2026.107263": {
+      "title": "Knowledge integration and decision-support evaluation in spatio-temporal graph neural networks for hydrological and flood modelling: A structured review with implications for flash flood forecasting",
+      "journal": "Environmental Modelling & Software",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "weekly-2026-W50"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1016/j.acags.2026.100437": {
+      "title": "Unifying hydrologic and hydraulic models using a machine learning-based generalized emulator",
+      "journal": "Applied Computing and Geosciences",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "weekly-2026-W50"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1007/s43621-026-05395-9": {
+      "title": "Application specific evaluation of physics informed DeepONet for rainfall runoff prediction across CAMELS-IND catchments",
+      "journal": "Discover Sustainability",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "weekly-2026-W50"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/hess-30-7651-2026": {
+      "title": "National-scale autocalibration of a physically-based hydrological model and evaluation of discharge and groundwater across 698 UK catchments",
+      "journal": "Hydrology and earth system sciences",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "weekly-2026-W50"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/hess-30-7773-2026": {
+      "title": "Incorporating irrigation effects into high-resolution daily land evaporation estimates over the Iberian Peninsula",
+      "journal": "Hydrology and earth system sciences",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "weekly-2026-W50"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/hess-30-7719-2026": {
+      "title": "Hydrologic implications of light-absorbing particle deposition on snow in High Mountain Asia rivers",
+      "journal": "Hydrology and earth system sciences",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "weekly-2026-W50"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1038/s44458-026-00192-x": {
+      "title": "Learning from Sahelian water management for Earth system science",
+      "journal": "Communications Sustainability",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "weekly-2026-W50"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1371/journal.pwat.0000632": {
+      "title": "Response of streamflow and groundwater systems in Colorado River basin headwaters to projected climate change",
+      "journal": "PLOS Water",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "weekly-2026-W50"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1016/j.ejrh.2026.104305": {
+      "title": "Hydrological responses of the glacierised Tarim River headwaters, northwest China, to the low-emission CMIP6 pathways SSP1–1.9 and SSP1–2.6",
+      "journal": "Journal of Hydrology: Regional Studies",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "weekly-2026-W50"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1016/j.ejrh.2026.104325": {
+      "title": "Runoff sensitivity and attribution uncertainty in the northeastern Tibetan Plateau: A comparison across multiple gridded meteorological datasets and Budyko formulations",
+      "journal": "Journal of Hydrology: Regional Studies",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "weekly-2026-W50"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1029/2026gl125778": {
+      "title": "Drought Propagation Over Land as a Source of Subseasonal Predictability",
+      "journal": "Geophysical Research Letters",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "weekly-2026-W50"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1016/j.wace.2026.100989": {
+      "title": "Drought self-propagation is stronger in drylands but more effectively mitigated by upwind vegetation greening",
+      "journal": "Weather and Climate Extremes",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "weekly-2026-W50"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1029/2026jd047258": {
+      "title": "Investigating the Contribution of Stratiform and Convective Rainfall to Urban Flooding Through Radar Observations",
+      "journal": "Journal of Geophysical Research Atmospheres",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "weekly-2026-W50"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1016/j.rse.2026.115826": {
+      "title": "Fractional water detection with VIIRS and deep learning to enhance global flood mapping",
+      "journal": "Remote Sensing of Environment",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "weekly-2026-W50"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.59395/ijadis.v7i3.1693": {
+      "title": "Integrating LSTM-Based Inflow Forecasting into Decision Support for Sustainable Reservoir Operation: A Case Study of Batutegi Dam",
+      "journal": "International Journal of Advances in Data and Information Systems",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "weekly-2026-W50"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1061/jwrmd5.wreng-7719": {
+      "title": "Multiobjective Derivation of Gated-Spillway Operating Rules under Hydrologic Uncertainty: A Two-Stage Simulation-Optimization Framework",
+      "journal": "Journal of Water Resources Planning and Management",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "weekly-2026-W50"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1061/jitse4.iseng-3066": {
+      "title": "Machine Learning Approach to Projecting Hydropower Generation and Water Supply in Multiuse Reservoirs under Climate Change",
+      "journal": "Journal of Infrastructure Systems",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "weekly-2026-W50"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1016/j.ecohyd.2026.100856": {
+      "title": "Hydrological invisibility: The challenge of unmapped small reservoirs in the management of the Pardo River Basin, Brazil",
+      "journal": "Ecohydrology & Hydrobiology",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "weekly-2026-W50"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -159188,6 +159378,29 @@
       "timestamp": "2026-12-21T11:05:14.047517",
       "date": "2026-12-21",
       "papers_found": 2
+    },
+    "weekly-2026-W50": {
+      "type": "weekly",
+      "timestamp": "2026-12-21T11:16:26.850421",
+      "date": "2026-12-21",
+      "topics": [
+        "hydrology",
+        "hydrologic model",
+        "river",
+        "runoff",
+        "streamflow",
+        "reservoir",
+        "water management",
+        "flood",
+        "drought",
+        "seasonal",
+        "land surface model",
+        "climate change",
+        "hydropower",
+        "surface water",
+        "irrigation",
+        "earth system model"
+      ]
     }
   }
 }
