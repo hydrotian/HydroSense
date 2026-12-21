@@ -150636,6 +150636,26 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.1038/s41467-026-80496-7": {
+      "title": "Risk-aware optimization reconciles productivity and sustainability in China’s wheat systems",
+      "journal": "Nature Communications",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "daily-2026-12-21"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1038/s41467-026-81134-y": {
+      "title": "Global dynamics of coastal reclamation and its impact on biodiversity and blue carbon",
+      "journal": "Nature Communications",
+      "first_seen": "2026-12-21",
+      "sources": [
+        "daily-2026-12-21"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -159162,6 +159182,12 @@
       "timestamp": "2026-12-20T11:04:40.354929",
       "date": "2026-12-12",
       "papers_found": 1
+    },
+    "daily-2026-12-21": {
+      "type": "daily",
+      "timestamp": "2026-12-21T11:05:14.047517",
+      "date": "2026-12-21",
+      "papers_found": 2
     }
   }
 }
