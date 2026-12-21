@@ -22077,6 +22077,24 @@
       "url": "https://www.nature.com/articles/d41586-026-04164-y",
       "decision": "rejected",
       "bucket": null
+    },
+    "https://www.nature.com/articles/d41586-026-04045-4": {
+      "first_seen": "2026-12-21",
+      "url": "https://www.nature.com/articles/d41586-026-04045-4",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/": {
+      "first_seen": "2026-12-21",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1154259": {
+      "first_seen": "2026-12-21",
+      "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+      "decision": "rejected",
+      "bucket": null
     }
   }
 }
