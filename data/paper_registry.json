@@ -150846,6 +150846,26 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.1073/pnas.2616010123": {
+      "title": "North American forest dieback simulated in response to mid-Holocene spring and summer drying",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "daily-2026-12-14"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1073/pnas.2532582123": {
+      "title": "Observed shifts in precipitation from gains to losses as Amazon deforestation scales up",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "first_seen": "2026-12-22",
+      "sources": [
+        "daily-2026-12-14"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -159401,6 +159421,12 @@
         "irrigation",
         "earth system model"
       ]
+    },
+    "daily-2026-12-14": {
+      "type": "daily",
+      "timestamp": "2026-12-22T11:06:52.189857",
+      "date": "2026-12-14",
+      "papers_found": 2
     }
   }
 }
