@@ -150866,6 +150866,36 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.1038/d41586-026-04087-8": {
+      "title": "AI data centres must account for seasonal water stress",
+      "journal": "Nature",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "daily-2026-12-15"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1038/s41467-026-80386-y": {
+      "title": "Light and interception capacity shape ecosystem light use efficiency globally",
+      "journal": "Nature Communications",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "daily-2026-12-15"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1038/s41467-026-79709-w": {
+      "title": "Spring green-up in northern ecosystems is delayed under milder drought conditions when frost and drought co-occur",
+      "journal": "Nature Communications",
+      "first_seen": "2026-12-23",
+      "sources": [
+        "daily-2026-12-15"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -159427,6 +159457,12 @@
       "timestamp": "2026-12-22T11:06:52.189857",
       "date": "2026-12-14",
       "papers_found": 2
+    },
+    "daily-2026-12-15": {
+      "type": "daily",
+      "timestamp": "2026-12-23T11:07:27.219215",
+      "date": "2026-12-15",
+      "papers_found": 3
     }
   }
 }
