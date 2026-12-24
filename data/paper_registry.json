@@ -150896,6 +150896,46 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.1038/s41586-026-11446-y": {
+      "title": "Projected AMOC weakening linked to numerical rather than physical mixing",
+      "journal": "Nature",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "daily-2026-12-16"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1029/2026gl126686": {
+      "title": "Surface Energy Seasonality Links Arctic Sea‐Ice Loss Across Past and Future Climates",
+      "journal": "Geophysical Research Letters",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "daily-2026-12-16"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1029/2025gl117219": {
+      "title": "Investigation of the Predictability in Data‐Driven Models With Relaxation Experiments",
+      "journal": "Geophysical Research Letters",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "daily-2026-12-16"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1038/s41558-026-02818-3": {
+      "title": "Climate models overestimate the spatial footprint of extratropical marine heatwaves",
+      "journal": "Nature Climate Change",
+      "first_seen": "2026-12-24",
+      "sources": [
+        "daily-2026-12-16"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -159463,6 +159503,12 @@
       "timestamp": "2026-12-23T11:07:27.219215",
       "date": "2026-12-15",
       "papers_found": 3
+    },
+    "daily-2026-12-16": {
+      "type": "daily",
+      "timestamp": "2026-12-24T11:08:02.576053",
+      "date": "2026-12-16",
+      "papers_found": 4
     }
   }
 }
