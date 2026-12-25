@@ -150936,6 +150936,46 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.1126/science.aej3898": {
+      "title": "Climate controls bedrock river concavity",
+      "journal": "Science",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "daily-2026-12-17"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1038/s41467-026-80391-1": {
+      "title": "Forest thinning and wildfire do not increase surface-water diversions in California",
+      "journal": "Nature Communications",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "daily-2026-12-17"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1126/science.aep1009": {
+      "title": "Ancient Peruvians employed clever architecture to brace for El Niño—and capture the floodwaters",
+      "journal": "Science",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "daily-2026-12-17"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1038/s41467-026-81180-6": {
+      "title": "Repeated marine heatwaves reorganize coral reefs for thermal resilience at the cost of diversity",
+      "journal": "Nature Communications",
+      "first_seen": "2026-12-25",
+      "sources": [
+        "daily-2026-12-17"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -159508,6 +159548,12 @@
       "type": "daily",
       "timestamp": "2026-12-24T11:08:02.576053",
       "date": "2026-12-16",
+      "papers_found": 4
+    },
+    "daily-2026-12-17": {
+      "type": "daily",
+      "timestamp": "2026-12-25T11:07:37.849316",
+      "date": "2026-12-17",
       "papers_found": 4
     }
   }
