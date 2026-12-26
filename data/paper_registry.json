@@ -150976,6 +150976,36 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.1073/pnas.2610617123": {
+      "title": "Rock diversity drives river network reorganization with implications for biotic diversification in continent interiors",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "daily-2026-12-18"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1038/s41467-026-80069-8": {
+      "title": "More equable past and future warm climates in unprecedented high-resolution simulations",
+      "journal": "Nature Communications",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "daily-2026-12-18"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1038/s41467-026-80370-6": {
+      "title": "Anthropogenic emissions amplify global soil moisture seasonality",
+      "journal": "Nature Communications",
+      "first_seen": "2026-12-26",
+      "sources": [
+        "daily-2026-12-18"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -159487,9 +159517,9 @@
     },
     "daily-2026-12-18": {
       "type": "daily",
-      "timestamp": "2026-12-18T11:07:03.427332",
+      "timestamp": "2026-12-26T11:07:38.020695",
       "date": "2026-12-18",
-      "papers_found": 2
+      "papers_found": 3
     },
     "daily-2026-12-19": {
       "type": "daily",
