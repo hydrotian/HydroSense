@@ -151006,6 +151006,16 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.1029/2026gl124497": {
+      "title": "Secondary Channels as Sediment Delivery Conduits to Deltaic Islands",
+      "journal": "Geophysical Research Letters",
+      "first_seen": "2026-12-27",
+      "sources": [
+        "daily-2026-12-27"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -159585,6 +159595,12 @@
       "timestamp": "2026-12-25T11:07:37.849316",
       "date": "2026-12-17",
       "papers_found": 4
+    },
+    "daily-2026-12-27": {
+      "type": "daily",
+      "timestamp": "2026-12-27T11:05:04.836146",
+      "date": "2026-12-27",
+      "papers_found": 1
     }
   }
 }
