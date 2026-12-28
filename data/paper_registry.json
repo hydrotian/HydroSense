@@ -151002,10 +151002,11 @@
       "journal": "Nature Communications",
       "first_seen": "2026-12-26",
       "sources": [
-        "daily-2026-12-18"
+        "daily-2026-12-18",
+        "weekly-2026-W51"
       ],
-      "appearance_count": 1,
-      "important": false
+      "appearance_count": 2,
+      "important": true
     },
     "10.1029/2026gl125286": {
       "title": "Compound Heatwave Drought Conditions Amplify Global Fire Activity",
@@ -151023,6 +151024,126 @@
       "first_seen": "2026-12-28",
       "sources": [
         "daily-2026-12-20"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1029/2026wr043598": {
+      "title": "Toward a Hydrological Foundation Model Through Contrastive Land‐Atmosphere Pretraining",
+      "journal": "Water Resources Research",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "weekly-2026-W51"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/hess-30-7985-2026": {
+      "title": "RiverGraphNet: Physically informed graph-based routing of gridded runoff through directed river networks",
+      "journal": "Hydrology and earth system sciences",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "weekly-2026-W51"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1029/2026wr044546": {
+      "title": "Conservative Graph Neural Network for Spatiotemporal Flood Prediction",
+      "journal": "Water Resources Research",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "weekly-2026-W51"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1002/rvr2.70079": {
+      "title": "MSA‐Autoformer‐xLSTM: A deep learning framework for river runoff forecasting with adaptive decomposition and extended memory",
+      "journal": "River",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "weekly-2026-W51"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/nhess-26-6487-2026": {
+      "title": "Do we still need a hydrological model for catchment-scale flash-flood simulation? A rain-on-grid answer for the 2021 Ahr flood event",
+      "journal": "Natural hazards and earth system sciences",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "weekly-2026-W51"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.2166/hydro.2026.320": {
+      "title": "Simulating hydrological drought-to-flood transitions associated with dry-to-wet precipitation shifts using conditional flow matching",
+      "journal": "Journal of Hydroinformatics",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "weekly-2026-W51"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1111/jfr3.70296": {
+      "title": "Drought Mitigation as a Driver of Flood Hazard: Assessing the Trade‐Offs Induced by Natural Water Retention Measures",
+      "journal": "Journal of Flood Risk Management",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "weekly-2026-W51"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/hess-30-7921-2026": {
+      "title": "Rating surfaces for quantifying compound flooding at points of interest",
+      "journal": "Hydrology and earth system sciences",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "weekly-2026-W51"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1080/02626667.2026.2767643": {
+      "title": "On the future of reservoir operation and its rift with current research directions",
+      "journal": "Hydrological Sciences Journal",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "weekly-2026-W51"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1007/s00477-026-03436-3": {
+      "title": "Scenario-neutral assessment of reservoir performance under climate change and shifts in monsoon seasonality",
+      "journal": "Stochastic Environmental Research and Risk Assessment",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "weekly-2026-W51"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1016/j.apenergy.2026.129557": {
+      "title": "Hydrologically constrained hydropower representation in PyPSA-Eur: Implications for European energy system planning",
+      "journal": "Applied Energy",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "weekly-2026-W51"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.5194/hess-30-8065-2026": {
+      "title": "High-resolution terrestrial water storage dynamics in Central Asia: Evaluating hydrological forcing datasets for GRACE downscaling",
+      "journal": "Hydrology and earth system sciences",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "weekly-2026-W51"
       ],
       "appearance_count": 1,
       "important": false
@@ -159611,6 +159732,29 @@
       "timestamp": "2026-12-28T11:05:08.531366",
       "date": "2026-12-20",
       "papers_found": 2
+    },
+    "weekly-2026-W51": {
+      "type": "weekly",
+      "timestamp": "2026-12-28T11:08:55.209933",
+      "date": "2026-12-28",
+      "topics": [
+        "hydrology",
+        "hydrologic model",
+        "river",
+        "runoff",
+        "streamflow",
+        "reservoir",
+        "water management",
+        "flood",
+        "drought",
+        "seasonal",
+        "land surface model",
+        "climate change",
+        "hydropower",
+        "surface water",
+        "irrigation",
+        "earth system model"
+      ]
     }
   }
 }
