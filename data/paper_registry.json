@@ -151006,6 +151006,26 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.1029/2026gl125286": {
+      "title": "Compound Heatwave Drought Conditions Amplify Global Fire Activity",
+      "journal": "Geophysical Research Letters",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "daily-2026-12-20"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1029/2026gl126227": {
+      "title": "Baroclinic Annular Mode Modulates Global Atmospheric Rivers and Extreme Precipitation",
+      "journal": "Geophysical Research Letters",
+      "first_seen": "2026-12-28",
+      "sources": [
+        "daily-2026-12-20"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -159585,6 +159605,12 @@
       "timestamp": "2026-12-25T11:07:37.849316",
       "date": "2026-12-17",
       "papers_found": 4
+    },
+    "daily-2026-12-20": {
+      "type": "daily",
+      "timestamp": "2026-12-28T11:05:08.531366",
+      "date": "2026-12-20",
+      "papers_found": 2
     }
   }
 }
