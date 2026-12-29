@@ -22605,6 +22605,84 @@
       "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
       "decision": "rejected",
       "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zkru71b": {
+      "first_seen": "2026-12-29",
+      "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zmqsdd5": {
+      "first_seen": "2026-12-29",
+      "url": "https://www.science.org/content/article/el-nino-brings-severe-drought-amazon-sparking-thousands-fires",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.science.org/doi/10.1126/science.zy9zihz": {
+      "first_seen": "2026-12-29",
+      "url": "https://www.science.org/content/article/most-compelling-cite-science-cite-news-stories-2026-picked-our-editors",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/": {
+      "first_seen": "2026-12-29",
+      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/": {
+      "first_seen": "2026-12-29",
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/": {
+      "first_seen": "2026-12-29",
+      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/": {
+      "first_seen": "2026-12-29",
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/": {
+      "first_seen": "2026-12-29",
+      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1152476": {
+      "first_seen": "2026-12-29",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1154954": {
+      "first_seen": "2026-12-29",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1151713": {
+      "first_seen": "2026-12-29",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1154199": {
+      "first_seen": "2026-12-29",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/": {
+      "first_seen": "2026-12-29",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "decision": "rejected",
+      "bucket": null
     }
   }
 }
