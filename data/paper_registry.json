@@ -151036,6 +151036,36 @@
       ],
       "appearance_count": 1,
       "important": false
+    },
+    "10.1029/2026gl127643": {
+      "title": "Late Oligocene Integration of the Evolving Yangtze River",
+      "journal": "Geophysical Research Letters",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "daily-2027-01-01"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1126/science.aen4515": {
+      "title": "Emerging pollutant risks in urban floods",
+      "journal": "Science",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "daily-2027-01-01"
+      ],
+      "appearance_count": 1,
+      "important": false
+    },
+    "10.1126/science.aep2559": {
+      "title": "'Giant experiment' to let fish through century-old dike",
+      "journal": "Science",
+      "first_seen": "2027-01-01",
+      "sources": [
+        "daily-2027-01-01"
+      ],
+      "appearance_count": 1,
+      "important": false
     }
   },
   "runs": {
@@ -159633,6 +159663,12 @@
       "timestamp": "2026-12-31T11:05:23.498103",
       "date": "2026-12-23",
       "papers_found": 0
+    },
+    "daily-2027-01-01": {
+      "type": "daily",
+      "timestamp": "2027-01-01T11:05:23.971673",
+      "date": "2027-01-01",
+      "papers_found": 3
     }
   }
 }
