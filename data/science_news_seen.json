@@ -22755,6 +22755,42 @@
       "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
       "decision": "rejected",
       "bucket": null
+    },
+    "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/": {
+      "first_seen": "2027-01-02",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/": {
+      "first_seen": "2027-01-02",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/": {
+      "first_seen": "2027-01-02",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/": {
+      "first_seen": "2027-01-02",
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/": {
+      "first_seen": "2027-01-02",
+      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "decision": "rejected",
+      "bucket": null
+    },
+    "https://www.technologyreview.com/?p=1152392": {
+      "first_seen": "2027-01-02",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "decision": "rejected",
+      "bucket": null
     }
   }
 }
